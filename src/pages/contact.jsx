@@ -59,13 +59,13 @@ const Contact = () => {
             padding: "40px",
           }}
         >
-          <h1>Contact Us</h1>
+          <h1>Contact Us </h1>
           <p style={{ marginTop: "20px", lineHeight: "1.8" }}>
             Have questions or suggestions? We'd love to hear from you.
           </p>
 
           <div style={{ marginTop: "30px" }}>
-            <h3>📍 Address</h3>
+            <h3>📍 Address </h3>
             <p>Bhiwandi, Maharashtra, India</p>
 
             <h3>📞 Phone</h3>
