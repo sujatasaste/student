@@ -68,10 +68,10 @@ const Contact = () => {
             <h3>📍 Address </h3>
             <p>Bhiwandi, Maharashtra, India</p>
 
-            <h3>📞 Phone</h3>
+            <h3>📞 Phone </h3>
             <p>+91 9876543210</p>
 
-            <h3>📧 Email</h3>
+            <h3>📧 Email </h3>
             <p>info@college.com</p>
           </div>
         </div>
